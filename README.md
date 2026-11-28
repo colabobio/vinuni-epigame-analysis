@@ -1,6 +1,6 @@
 # Analysis of VinUni epigame dataset
 
-Analysis of the epigame data in the manuscript [Evaluating Behavioral Parallelism and Cost Incentives in Voluntary Quarantine: A Randomized App-Based Epidemic Game at VinUniversity in Hanoi, Vietnam](https://doi.org/10.64898/2026.10.06.26364443) 
+Analysis of the epigame data in the manuscript "Evaluating Behavioral Parallelism and Cost Incentives in Voluntary Quarantine: A Randomized App-Based Epidemic Game at VinUniversity in Hanoi, Vietnam" [medRxiv preprint](https://doi.org/10.64898/2026.10.06.26364443).
 
 ## Instructions
 
